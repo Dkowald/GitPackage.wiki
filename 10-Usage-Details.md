@@ -1,43 +1,73 @@
 ## Usage Details
 
-  The Git command **MUST** be available on the path.
+The Git command **MUST** be available on the path.
 
-  The git repository should use **Tags** to identify specific version(s).
+Each git package must be named (via **Include** attribute),
+the name describes the sub-folder used for checkout.
 
-  Add reference to the package.
+Each git package must have a Uri, describing the source repository.
 
+There are 3 ways to use GitPackages
+
+1. Versioned - use for strict file selection
+2. Unversioned - use to stay at latest.
+3. Attached - use for updatable.
+
+
+Each has their own advantage and dis advantages.
+
+### Versioned
+
+Versioned GitPackages use a **Tags** to identify specific version(s).
+```XML
+<ItemGroup>
+  <GitPackage Include="Sample"
+              Version="2"
+              Uri="C:\tmp\Sample" />
+</ItemGroup>
+```
+#### Pro
+1. Strict file selection.
+2. Updated on every build.
+3. Use cached clone.
+#### Con
+4. Repository must provide **Tags** for versions.
+
+### Unversioned
+These describe only the source repository and target folder.
+```XML
+<ItemGroup>
+  <!--Delete SampleNoVersion.ver to refresh-->
+  <GitPackage Include="SampleNoVersion"
+              Uri="C:\tmp\Sample" />
+</ItemGroup>
+```
+#### Pro
+1. Uses cached clone.
+2. Repository doesn't need Tags.
+
+#### Con
+2. Not updated with the build.
+3. Not strict on files.
+
+To update, either delete the **.ver** file, 
+  or use msbuild **GitPackRefresh** to get latest.
+
+### Attached
+Clones the repository into the sub directory.
+This allows the repository to be updated (commit / push etc).
   ```XML
   <ItemGroup>
-    <GitPackage Include="Sample"
-                Version="2"
-                Uri="C:\tmp\Sample" />
-  </ItemGroup>
-  ```
-  Where
-
-  |Attribute| Sample|  Description|
-  |-------- |--------|-----------|
-  | Include | Sample | Name used for package |
-  | Version | 2      |Git tag used to identify version |
-  | Uri     | C:\tmp\Sample | Uri to git repository |
-  
-  ### Use a git package without a version
-  
-  Optionally you can omit the Version attribute.
-  
-  Without a Version; GitPackage will just use the latest commit it currently has.
-  
-  Updates then become a manual process.
-  
-  You can use the MSBuild target : **GitPackRefresh** to fetch the latest for all referenced un-versioned GitPackages.
-  
-  Or, the simpler approach,
-  
-  Delete the packages current __.ver__ file; the next build will trigger a fetch and checkout for you.
-  ```XML
-  <ItemGroup>
-    <!--Delete SampleNoVersion.ver to refresh-->
-    <GitPackage Include="SampleNoVersion"
+    <GitPackage Include="SampleAttached"
+                Attach="master"
                 Uri="C:\tmp\Sample"/>
   </ItemGroup>
   ```
+#### Pro
+1. Can update in-place
+
+#### Con
+2. Not updated with build.
+3. Not strict on files.
+4. Uses more disk, no clone cache
+5. Manual management via normal git commands.
