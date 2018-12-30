@@ -8,7 +8,6 @@
     Uri="https://gist.github.com/df49cda62ea033be1eda60333921675a.git" />
   ```
   
-
   ### Provide Absolute versions of URL helper methods for AspNet.Core
   ```XML
   <GitPackage Include="UrlAbsolute"

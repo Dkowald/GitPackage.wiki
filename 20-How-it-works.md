@@ -3,11 +3,11 @@
 
   On restore (build) the main Target **GitPackRestore** is used
 
-  1. Current data from project's gist folder is read.
+  1. **Load** current data from project's gist folder is read.
   2. **Clone** any missing repository's to local cache folder (HOME/.gitpack)
   3. **Fetch** if local clone doesn't have Version (tag).
-  4. Delete current project gists that don't match.
-  5. **add workspace** in project for each package; using Version tag.
+  4. **Prune** current project gist folders that don't match.
+  5. **Add** worktree in project for each package; using Version tag.
 
   An MSBuild task written in CSharp loads current file-system data for easier use in MSBuild.
 
