@@ -21,3 +21,10 @@
     Version="1.0.0"
     Uri="https://gist.github.com/Dkowald/28ea6f6bd38562c131a76052587c6268" />
   ```
+
+### CryptoWrapper a Disposable CryptoStream 
+```xml
+  <GitPackage Include="CryptoWrapper"
+    Version="1.0.0"
+    Uri="https://gist.github.com/9c4441359c948176b5be7797193e85d7.git" />
+  ```
