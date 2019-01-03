@@ -1,3 +1,4 @@
+<!-- --- title: Usage Details -->
 ## Usage Details
 
 The Git command **MUST** be available on the path.
