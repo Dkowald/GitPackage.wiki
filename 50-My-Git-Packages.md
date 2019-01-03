@@ -35,3 +35,17 @@
     Version="1.0.0"
     Uri="https://gist.github.com/29f7577ab5155bbba0a9375d9cde37b1.git" />
   ```
+
+### Resolve file system paths using case-aware
+```xml
+  <GitPackage Include="CaseAwarePath"
+    Version="1.0.0"
+    Uri="https://gist.github.com/efed4a9cddb86f6cf2de49b9166a4163.git" />
+  ```
+
+### Physical IFileProvider; with case-aware resolve
+```xml
+  <GitPackage Include="CaseAwareProvider"
+    Version="1.0.0"
+    Uri="https://gist.github.com/859715d703f5c1030c679aa394c48679.git" />
+  ```
