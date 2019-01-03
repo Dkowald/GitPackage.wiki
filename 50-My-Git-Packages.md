@@ -28,3 +28,10 @@
     Version="1.0.0"
     Uri="https://gist.github.com/9c4441359c948176b5be7797193e85d7.git" />
   ```
+
+### IFileInfo to FileInfo or DirectoryInfo 
+```xml
+  <GitPackage Include="FileProviderConverter"
+    Version="1.0.0"
+    Uri="https://gist.github.com/29f7577ab5155bbba0a9375d9cde37b1.git" />
+  ```
