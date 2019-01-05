@@ -33,7 +33,7 @@
 ```xml
   <GitPackage Include="FileProviderConverter"
     Version="1.0.0"
-    Uri="https://gist.github.com/b0e78c837464e463aded4f7336605db6.git" />
+    Uri="https://gist.github.com/29f7577ab5155bbba0a9375d9cde37b1.git" />
   ```
 
 ### Resolve file system paths using case-aware
@@ -54,5 +54,5 @@
 ```xml
   <GitPackage Include="PrivateSetterContractResolver"
     Version="1.0.0"
-    Uri="https://gist.github.com/859715d703f5c1030c679aa394c48679.git" />
+    Uri="https://gist.github.com/b0e78c837464e463aded4f7336605db6.git" />
   ```
