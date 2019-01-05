@@ -49,3 +49,10 @@
     Version="1.0.0"
     Uri="https://gist.github.com/859715d703f5c1030c679aa394c48679.git" />
   ```
+
+### Newtonsoft.Json contract resolver to allow non-public property setters
+```xml
+  <GitPackage Include="PrivateSetterContractResolver"
+    Version="1.0.0"
+    Uri="https://gist.github.com/859715d703f5c1030c679aa394c48679.git" />
+  ```
