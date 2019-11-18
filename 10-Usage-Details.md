@@ -12,8 +12,7 @@ There are 3 ways to use GitPackages
 
 1. Versioned - use for strict file selection
 2. Unversioned - use to stay at latest.
-3. Attached - use for updatable.
-
+3. ~~Attached - use for updatable.~~
 
 Each has their own advantage and dis advantages.
 
@@ -55,20 +54,4 @@ To update, either delete the **.ver** file,
   or use msbuild **GitPackRefresh** to get latest.
 
 ### Attached
-Clones the repository into the sub directory.
-This allows the repository to be updated (commit / push etc).
-  ```XML
-  <ItemGroup>
-    <GitPackage Include="SampleAttached"
-                Attach="master"
-                Uri="C:\tmp\Sample"/>
-  </ItemGroup>
-  ```
-#### Pro
-1. Can update in-place
-
-#### Con
-2. Not updated with build.
-3. Not strict on files.
-4. Uses more disk, no clone cache
-5. Manual management via normal git commands.
+Removed in favour of just using git [sub-modules](https://git-scm.com/book/en/v2/Git-Tools-Submodules)
