@@ -1,4 +1,3 @@
-  # My Git Packages
   A list of repositories that you might find handy.
   
   ### Extensions so FileInfo and DirectoryInfo include functions from Path and File

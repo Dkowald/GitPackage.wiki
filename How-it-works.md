@@ -1,4 +1,6 @@
-  ## How it works
+An overview of the code behind GitPackages.
+
+  ## Overview
   A custom build task is used to manage the **GitPackages**
 
   The custom task loads data from the local project gist folder (GitPack-ProjectDir).

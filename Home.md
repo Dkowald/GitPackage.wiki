@@ -1,6 +1,4 @@
-  # GitPackage wiki
- 
-  GitPackage aims to use Git Repositories in a similar way as NuGet packages.
+GitPackage aims to use Git Repositories in a similar way as NuGet packages.
 
   ## Why? 
   Sometimes I just want to share a few lines of code between projects.
